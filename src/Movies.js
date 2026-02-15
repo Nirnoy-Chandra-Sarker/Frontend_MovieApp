@@ -48,7 +48,7 @@ const Movies = () => {
                     <div style={{ display: 'flex', gap: '10px' }}>
                         <Form.Control 
                             type="text" 
-                            placeholder="Search title (e.g. Titanic)" 
+                            placeholder="Search title (Search For Your Favourite Movies)" 
                             value={search}
                             onChange={(e) => setSearch(e.target.value)}
                         />

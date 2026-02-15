@@ -7,9 +7,11 @@ import Movies from './Movies';
 import MovieDetails from './MovieDetails'; 
 
 const Home = () => (
-    <Container className="mt-5 text-white text-center">
-        <h1>Welcome to Movie App</h1>
-        <p>Click "Movies" to start browsing.</p>
+    <Container className="mt-5">
+        <div className="p-5 text-center bg-white rounded shadow-sm">
+            <h1 className="text-dark">Welcome to the Awesome Movie App! 🍿</h1>
+            <p className="text-muted">Click "Movies" to start browsing.</p>
+        </div>
     </Container>
 );
 
